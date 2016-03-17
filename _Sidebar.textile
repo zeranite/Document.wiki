@@ -1,1 +1,1 @@
-"Home":https://github.com/zeranite/Document/wiki/
+* "Home":https://github.com/zeranite/Document/wiki/
