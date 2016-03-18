@@ -8,3 +8,6 @@ Click on User Name or User Picture Profile for open User Menu
 
 ### My Profile
 
+You can change your profile data in this menu
+
+![](http://www.mx7.com/i/b06/lU3YDv.png)
