@@ -14,6 +14,6 @@
 
 ![](http://www.mx7.com/i/dcb/1fYtDg.png)
 
-4.Than click Login
+4.Then click Login
 
 ![](http://www.mx7.com/i/e41/scZu2y.png)
