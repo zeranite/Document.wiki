@@ -4,4 +4,4 @@
 - [User Menu](https://github.com/zeranite/Document/wiki/User-Menu)
   - [My Profile](https://github.com/zeranite/Document/wiki/User-Menu#my-profile)
   - [Change Password](https://github.com/zeranite/Document/wiki/User-Menu#change-password)
-  - [Setting](https://github.com/zeranite/Document/wiki/User-Menu#setting)
+  - [Setting](https://github.com/zeranite/Document/wiki/Setting)
