@@ -5,3 +5,4 @@
   - [My Profile](https://github.com/zeranite/Document/wiki/User-Menu#my-profile)
   - [Change Password](https://github.com/zeranite/Document/wiki/User-Menu#change-password)
   - [Setting](https://github.com/zeranite/Document/wiki/Setting)
+    - [Alert](https://github.com/zeranite/Document/wiki/Setting#alert)
