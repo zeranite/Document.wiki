@@ -5,7 +5,7 @@
   - [My Profile](https://github.com/zeranite/Document/wiki/User-Menu#my-profile)
   - [Change Password](https://github.com/zeranite/Document/wiki/User-Menu#change-password)
   - [Setting](https://github.com/zeranite/Document/wiki/Setting)
-    - [Alert](https://github.com/zeranite/Document/wiki/Setting#alert)
+    - [Alerts](https://github.com/zeranite/Document/wiki/Setting#alerts)
     - [Users](https://github.com/zeranite/Document/wiki/Setting#users)
     - [Social Network Accounts](https://github.com/zeranite/Document/wiki/Setting#social-network-accounts)
     - [Reports](https://github.com/zeranite/Document/wiki/Setting#reports)
