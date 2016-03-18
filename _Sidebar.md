@@ -1,0 +1,3 @@
+- "Home":https://github.com/zeranite/Document/wiki/
+- "Getting Started":https://github.com/zeranite/Document/wiki/Getting-Started
+- "How To Use":https://github.com/zeranite/Document/wiki/
