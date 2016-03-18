@@ -1,7 +1,7 @@
 - [Home](https://github.com/zeranite/Document/wiki/)
 - [Getting Started](https://github.com/zeranite/Document/wiki/Getting-Started)
 - [How To Use](https://github.com/zeranite/Document/wiki/How-To-Use)
-- [User Menu](https://github.com/zeranite/Document/wiki/)
+- [User Menu](https://github.com/zeranite/Document/wiki/User-Menu)
   - [My Profile](https://github.com/zeranite/Document/wiki/)
   - [Change Password](https://github.com/zeranite/Document/wiki/)
   - [Setting](https://github.com/zeranite/Document/wiki/)
