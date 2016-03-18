@@ -13,3 +13,7 @@
 3.Enter Username & Password
 
 ![](http://www.mx7.com/i/dcb/1fYtDg.png)
+
+4.Than click Login
+
+![](http://www.mx7.com/i/e41/scZu2y.png)
