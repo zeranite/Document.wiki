@@ -21,3 +21,13 @@ Profile Pictues :
 ***
 
 ### Change Password
+
+You can change your password in this menu
+
+![](http://www.mx7.com/i/dfb/qEWseP.png)
+
+<pre><code class="markdown">Password :
+Confirm Password :
+</code></pre>
+
+***
