@@ -23,11 +23,24 @@
 #### Alerts - Assign
 
 ![](http://www.mx7.com/i/bf6/Erx5jH.png)
+
 ***
 
 ### Users
 
-Click on User Name or User Picture Profile for open User Menu
+คำอธิบาย
+
+![](http://www.mx7.com/i/96f/IqFqyQ.png)
+
+***
+
+#### All Users
+
+![]()
+
+***
+
+#### User Permision
 
 ![]()
 
