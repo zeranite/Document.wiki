@@ -9,13 +9,31 @@
 <pre><code class="markdown">Custom Range: You can choose date range on this menu.
 </code></pre>
 
-Source: Choose source for report.
+2.Source
 
-Type of Report: Choose type of report.
+![](http://www.mx7.com/i/5e8/WICpwt.png)
 
-Export: 
+<pre><code class="markdown">Source: You can choose the data source to show on this report.
+</code></pre>
 
-***
+3.Type of Report
+
+![](http://www.mx7.com/i/abe/lS8MRE.png)
+
+<pre><code class="markdown">
+</code></pre>
+
+4.Export
+
+![](http://www.mx7.com/i/9bf/gp1COY.png)
+
+<pre><code class="markdown">Preview: Choose this option if you want to preview your report.
+Excel (.xls): Choose this option if you want to export to xls file.
+</code></pre>
+
+5.If you sure of your option then Click the OK button.
+
+![](http://www.mx7.com/i/bab/MnMQaD.png)
 
 #### Work day report
 
