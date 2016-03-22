@@ -43,6 +43,9 @@ Excel (.xls): Choose this option if you want to export to xls file.
 
 1.User
 
+<pre><code class="markdown">
+</code></pre>
+
 ![](http://www.mx7.com/i/52f/7Fwq0Y.png)
 
 2.Date Range
@@ -59,3 +62,7 @@ Excel (.xls): Choose this option if you want to export to xls file.
 <pre><code class="markdown">Preview: Choose this option if you want to preview your report.
 Excel (.xls): Choose this option if you want to export to xls file.
 </code></pre>
+
+4.If you sure of your option then Click the OK button.
+
+![](http://www.mx7.com/i/bab/MnMQaD.png)
