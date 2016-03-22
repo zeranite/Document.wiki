@@ -35,6 +35,27 @@ Excel (.xls): Choose this option if you want to export to xls file.
 
 ![](http://www.mx7.com/i/bab/MnMQaD.png)
 
+***
+
 #### Work day report
 
 ![](http://www.mx7.com/i/d1a/VrTFPY.png)
+
+1.User
+
+![](http://www.mx7.com/i/52f/7Fwq0Y.png)
+
+2.Date Range
+
+![](http://www.mx7.com/i/b83/xGdqn2.png)
+
+<pre><code class="markdown">Source: You can choose the data source to show on this report.
+</code></pre>
+
+3.Export
+
+![](http://www.mx7.com/i/9bf/gp1COY.png)
+
+<pre><code class="markdown">Preview: Choose this option if you want to preview your report.
+Excel (.xls): Choose this option if you want to export to xls file.
+</code></pre>
