@@ -16,7 +16,7 @@ E-mail: Enter your new e-mail address.
 Profile Picture: Click the Choose File button to change your new profile picture.
 </code></pre>
 
-Click the Update button to access your account.
+Click the Update button to change your profile.
 
 ![](http://www.mx7.com/i/a2c/BvfDNC.png)
 
@@ -32,6 +32,6 @@ You can change your password in this menu
 Confirm Password: Re-enter your new password to confirm its spelling.
 </code></pre>
 
-Click the Update button to access your account.
+Click the Update button to change your password.
 
 ![](http://www.mx7.com/i/a2c/BvfDNC.png)
