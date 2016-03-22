@@ -29,3 +29,7 @@ You can change your password in this menu
 <pre><code class="markdown">Password: Enter your preferred new password.
 Confirm Password: Re-enter your new password to confirm its spelling.
 </code></pre>
+
+Click the Update button to access your account.
+
+![](http://www.mx7.com/i/a2c/BvfDNC.png)
