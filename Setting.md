@@ -1,8 +1,14 @@
 ### Alerts
 
-Click on User Name or User Picture Profile for open User Menu
+คำอธิบาย
 
-![]()
+![](http://www.mx7.com/i/933/ut4Lyw.png)
+
+#### Alerts - New/Reopened Case (Default for Subject)
+
+![](http://www.mx7.com/i/ab6/e1Qfvb.png)
+
+![](http://www.mx7.com/i/e2d/zqD61l.png)
 
 ***
 
