@@ -18,6 +18,10 @@ E-mail :
 Profile Pictues : 
 </code></pre>
 
+Click the Update button to access your account.
+
+![](http://www.mx7.com/i/a2c/BvfDNC.png)
+
 ***
 
 ### Change Password
