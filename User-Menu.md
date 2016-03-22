@@ -12,7 +12,7 @@ You can change your profile data in this menu
 
 ![](http://www.mx7.com/i/b06/lU3YDv.png)
 
-<pre><code class="markdown">Username :
+<pre><code class="markdown">Username : 
 Name :
 E-mail : 
 Profile Pictues : 
@@ -26,6 +26,6 @@ You can change your password in this menu
 
 ![](http://www.mx7.com/i/dfb/qEWseP.png)
 
-<pre><code class="markdown">Password :
-Confirm Password :
+<pre><code class="markdown">Password: Enter your preferred new password.
+Confirm Password: Re-enter your new password to confirm its spelling.
 </code></pre>
