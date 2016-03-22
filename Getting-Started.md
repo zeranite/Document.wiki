@@ -14,7 +14,7 @@
 ![](http://www.mx7.com/i/dcb/1fYtDg.png)
 
 <pre><code class="markdown">Username: Type your username in this field.
-Password: Type your password in this field
+Password: Type your password in this field.
 </code></pre>
 
 4.Click the Login button to access your account.
