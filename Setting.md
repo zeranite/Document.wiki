@@ -1,7 +1,5 @@
 #### Report
 
-![](http://www.mx7.com/i/e94/v1kgrz.png)
-
 1.Date Range
 
 ![](http://www.mx7.com/i/e6e/Ji5PxX.png)
@@ -43,10 +41,10 @@ Excel (.xls): Choose this option if you want to export to xls file.
 
 1.User
 
+![](http://www.mx7.com/i/52f/7Fwq0Y.png)
+
 <pre><code class="markdown">
 </code></pre>
-
-![](http://www.mx7.com/i/52f/7Fwq0Y.png)
 
 2.Date Range
 
