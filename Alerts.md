@@ -21,5 +21,3 @@
 #### Alerts - Assign
 
 ![](http://www.mx7.com/i/bf6/Erx5jH.png)
-
-***
