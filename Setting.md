@@ -37,7 +37,7 @@ Excel (.xls): Choose this option if you want to export to xls file.
 
 #### Work day report
 
-![](http://www.mx7.com/i/d1a/VrTFPY.png)
+![](http://www.mx7.com/i/dee/whjw6g.png)
 
 1.User
 
