@@ -1,5 +1,3 @@
-คำอธิบาย
-
 ![](http://www.mx7.com/i/933/ut4Lyw.png)
 
 ***
