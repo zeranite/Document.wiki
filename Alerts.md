@@ -1,8 +1,4 @@
-![](http://www.mx7.com/i/e4a/oD4V3M.png)
-
-***
-
-#### Alerts - New/Reopened Case (Default for Subject)
+### New/Reopened Case (Default for Subject)
 
 ![](http://www.mx7.com/i/e1d/LYH1IT.png)
 
@@ -16,7 +12,7 @@
 
 ***
 
-#### Alert - New/Reopened Case (User Subscribe)
+### New/Reopened Case (User Subscribe)
 
 ![](http://www.mx7.com/i/aba/QYUsLI.png)
 
@@ -25,7 +21,7 @@
 
 ***
 
-#### Alerts - Assign
+### Assigned Case
 
 ![](http://www.mx7.com/i/dd5/MieXSz.png)
 
