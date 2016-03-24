@@ -41,14 +41,14 @@ Excel (.xls): Choose this option if you want to export to xls file.
 
 ![](http://www.mx7.com/i/e41/rFCZH4.png)
 
-<pre><code class="markdown">
+<pre><code class="markdown"User : Youcan choose user>
 </code></pre>
 
 2.Date Range
 
 ![](http://www.mx7.com/i/e17/WQjtaI.png)
 
-<pre><code class="markdown">Source: You can choose the data source to show on this report.
+<pre><code class="markdown">Custom Range: You can choose date range on this menu.
 </code></pre>
 
 3.Export
