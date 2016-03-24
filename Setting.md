@@ -39,21 +39,21 @@ Excel (.xls): Choose this option if you want to export to xls file.
 
 1.User
 
-![](http://www.mx7.com/i/52f/7Fwq0Y.png)
+![](http://www.mx7.com/i/e41/rFCZH4.png)
 
 <pre><code class="markdown">
 </code></pre>
 
 2.Date Range
 
-![](http://www.mx7.com/i/b83/xGdqn2.png)
+![](http://www.mx7.com/i/e17/WQjtaI.png)
 
 <pre><code class="markdown">Source: You can choose the data source to show on this report.
 </code></pre>
 
 3.Export
 
-![](http://www.mx7.com/i/9bf/gp1COY.png)
+![](http://www.mx7.com/i/a92/q2am1H.png)
 
 <pre><code class="markdown">Preview: Choose this option if you want to preview your report.
 Excel (.xls): Choose this option if you want to export to xls file.
