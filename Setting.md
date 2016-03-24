@@ -1,4 +1,4 @@
-#### Report
+### Report
 
 1.Date Range
 
@@ -35,7 +35,7 @@ Excel (.xls): Choose this option if you want to export to xls file.
 
 ***
 
-#### Work day report
+### Work day report
 
 1.User
 
