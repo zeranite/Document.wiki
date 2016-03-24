@@ -41,7 +41,7 @@ Excel (.xls): Choose this option if you want to export to xls file.
 
 ![](http://www.mx7.com/i/e41/rFCZH4.png)
 
-<pre><code class="markdown"User : Youcan choose user>
+<pre><code class="markdown"User : Select users to be included in the report>
 </code></pre>
 
 2.Date Range
