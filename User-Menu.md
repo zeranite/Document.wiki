@@ -10,6 +10,8 @@ You can change your profile data in this menu
 
 ![](http://www.mx7.com/i/b06/lU3YDv.png)
 
+![](http://www.mx7.com/i/512/bQVBrL.png)
+
 <pre><code class="markdown">Username: Enter your new username.
 Name: Enter your new name.
 E-mail: Enter your new e-mail address.
