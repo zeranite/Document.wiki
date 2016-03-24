@@ -8,8 +8,6 @@ Click on User Name or User Picture Profile for open User Menu
 
 You can change your profile data in this menu
 
-![](http://www.mx7.com/i/b06/lU3YDv.png)
-
 ![](http://www.mx7.com/i/512/bQVBrL.png)
 
 <pre><code class="markdown">Username: Enter your new username.
@@ -28,7 +26,7 @@ Click the Update button to change your profile.
 
 You can change your password in this menu
 
-![](http://www.mx7.com/i/dfb/qEWseP.png)
+![](http://www.mx7.com/i/a30/PGoR95.png)
 
 <pre><code class="markdown">Password: Enter your preferred new password.
 Confirm Password: Re-enter your new password to confirm its spelling.
