@@ -5,4 +5,12 @@
 <pre><code class="markdown">
 </code></pre>
 
+#### Add new
+
+Click the Add new button to The next step.
+
+![](http://www.mx7.com/i/cc7/fqovSD.png)
+
+1[](http://www.mx7.com/i/596/nCdo3V.png)
+
 ***
