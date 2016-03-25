@@ -16,12 +16,16 @@ Login your facebook account on this page.
 
 ![](http://www.mx7.com/i/be5/UbNOgW.png)
 
+***
+
 #### Twitter
 
 ![](http://www.mx7.com/i/504/X12Hi2.png)
 
 <pre><code class="markdown">
 </code></pre>
+
+***
 
 #### Instagram
 
@@ -30,6 +34,8 @@ Login your facebook account on this page.
 <pre><code class="markdown">
 </code></pre>
 
+***
+
 #### Pantip
 
 ![](http://www.mx7.com/i/aec/xYZZP3.png)
@@ -37,11 +43,11 @@ Login your facebook account on this page.
 <pre><code class="markdown">Please contact support team to activate new Pantip account
 </code></pre>
 
+***
+
 #### Email
 
 ![](http://www.mx7.com/i/d6f/jbP8Pt.png)
 
 <pre><code class="markdown">Please contact support team to activate new Email account
 </code></pre>
-
-***
