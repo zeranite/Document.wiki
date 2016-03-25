@@ -1,5 +1,7 @@
 ### All Users
 
+You can Add new, Edit, Change password or Remove user account in this menu.
+
 ![](http://www.mx7.com/i/b22/sOZknj.png)
 
 #### Add new
