@@ -24,11 +24,15 @@ Click the Create button to create a new user.
 
 ![](http://www.mx7.com/i/1d7/cNawKo.png)
 
+***
+
 #### Edit
 
 ![](http://www.mx7.com/i/e77/yYzLnT.png)
 
 Click [Here](https://github.com/zeranite/Document/wiki/User-Menu#my-profile) to read more.
+
+***
 
 #### Change Password
 
