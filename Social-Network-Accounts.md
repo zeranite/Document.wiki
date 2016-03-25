@@ -6,27 +6,39 @@ Click the Add new button to The next step.
 
 ![](http://www.mx7.com/i/596/nCdo3V.png)
 
-<pre><code class="markdown">
-</code></pre>
-
 #### Facebook
 
 ![](http://www.mx7.com/i/5a5/DPAEg2.png)
+
+<pre><code class="markdown">
+</code></pre>
 
 #### Twitter
 
 ![](http://www.mx7.com/i/504/X12Hi2.png)
 
+<pre><code class="markdown">
+</code></pre>
+
 #### Instagram
 
 ![](http://www.mx7.com/i/ad8/yHm1m5.png)
+
+<pre><code class="markdown">
+</code></pre>
 
 #### Pantip
 
 ![](http://www.mx7.com/i/aec/xYZZP3.png)
 
+<pre><code class="markdown">
+</code></pre>
+
 #### E-mail
 
 ![](http://www.mx7.com/i/d6f/jbP8Pt.png)
+
+<pre><code class="markdown">
+</code></pre>
 
 ***
