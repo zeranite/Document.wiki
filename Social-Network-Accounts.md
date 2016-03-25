@@ -10,8 +10,7 @@ Click the Add new button to The next step.
 
 ![](http://www.mx7.com/i/5a5/DPAEg2.png)
 
-<pre><code class="markdown">
-</code></pre>
+![](http://www.mx7.com/i/be5/UbNOgW.png)
 
 #### Twitter
 
