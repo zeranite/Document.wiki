@@ -12,12 +12,12 @@ Click the Add new button to The next step.
 
 ![](http://www.mx7.com/i/56c/zjkSBM.png)
 
-<pre><code class="markdown">Username:
-Password:
-Confirm Password:
-Name:
-E-mail:
-Profile Picture:
+<pre><code class="markdown">Username: Enter your new username.
+Password: Enter your preferred new password.
+Confirm Password: Re-enter your new password to confirm its spelling.
+Name: Enter your new name.
+E-mail: Enter your new e-mail address.
+Profile Picture: Click the Choose File button to change your new profile picture.
 </code></pre>
 
 Click the Create button to create a new user.
