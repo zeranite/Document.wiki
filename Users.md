@@ -6,6 +6,8 @@
 
 #### Add new
 
+Click the Add new button to create a new user.
+
 ![](http://www.mx7.com/i/a67/vYyOlI.png)
 
 ![](http://www.mx7.com/i/56c/zjkSBM.png)
