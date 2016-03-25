@@ -6,7 +6,7 @@
 
 #### Add new
 
-Click the Add new button to create a new user.
+Click the Add new button to The next step.
 
 ![](http://www.mx7.com/i/a67/vYyOlI.png)
 
@@ -19,6 +19,9 @@ Name:
 E-mail:
 Profile Picture:
 </code></pre>
+
+Click the Create button to create a new user.
+![](http://www.mx7.com/i/1d7/cNawKo.png)
 
 ***
 
