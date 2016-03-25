@@ -1,13 +1,13 @@
 ### Report
 
-#### Date Range
+##### Date Range
 
 ![](http://www.mx7.com/i/aeb/nl3H8j.png)
 
 <pre><code class="markdown">Custom Range: You can choose date range on this menu.
 </code></pre>
 
-#### Source
+##### Source
 
 ![](http://www.mx7.com/i/5fc/laxCmu.png)
 
@@ -29,7 +29,7 @@
 Excel (.xls): Choose this option if you want to export to xls file.
 </code></pre>
 
-#### If you sure of your option then Click the OK button.
+If you sure of your option then Click the OK button.
 
 ![](http://www.mx7.com/i/bab/MnMQaD.png)
 
@@ -37,21 +37,21 @@ Excel (.xls): Choose this option if you want to export to xls file.
 
 ### Work day report
 
-1.User
+#### User
 
 ![](http://www.mx7.com/i/e41/rFCZH4.png)
 
 <pre><code class="markdown">User : Select users to be included in the report
 </code></pre>
 
-2.Date Range
+#### Date Range
 
 ![](http://www.mx7.com/i/e17/WQjtaI.png)
 
 <pre><code class="markdown">Custom Range: You can choose date range on this menu.
 </code></pre>
 
-3.Export
+#### Export
 
 ![](http://www.mx7.com/i/a92/q2am1H.png)
 
@@ -59,6 +59,6 @@ Excel (.xls): Choose this option if you want to export to xls file.
 Excel (.xls): Choose this option if you want to export to xls file.
 </code></pre>
 
-4.If you sure of your option then Click the OK button.
+#### If you sure of your option then Click the OK button.
 
 ![](http://www.mx7.com/i/bab/MnMQaD.png)
