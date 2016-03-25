@@ -1,27 +1,27 @@
 ### Report
 
-1.Date Range
+#### Date Range
 
 ![](http://www.mx7.com/i/aeb/nl3H8j.png)
 
 <pre><code class="markdown">Custom Range: You can choose date range on this menu.
 </code></pre>
 
-2.Source
+#### Source
 
 ![](http://www.mx7.com/i/5fc/laxCmu.png)
 
 <pre><code class="markdown">Source: You can choose the data source to show on this report.
 </code></pre>
 
-3.Type of Report
+#### Type of Report
 
 ![](http://www.mx7.com/i/c7b/Hyv58T.png)
 
 <pre><code class="markdown">
 </code></pre>
 
-4.Export
+#### Export
 
 ![](http://www.mx7.com/i/a92/q2am1H.png)
 
@@ -29,7 +29,7 @@
 Excel (.xls): Choose this option if you want to export to xls file.
 </code></pre>
 
-5.If you sure of your option then Click the OK button.
+#### If you sure of your option then Click the OK button.
 
 ![](http://www.mx7.com/i/bab/MnMQaD.png)
 
