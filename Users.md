@@ -12,7 +12,12 @@ Click the Add new button to create a new user.
 
 ![](http://www.mx7.com/i/56c/zjkSBM.png)
 
-<pre><code class="markdown">
+<pre><code class="markdown">Username:
+Password:
+Confirm Password:
+Name:
+E-mail:
+Profile Picture:
 </code></pre>
 
 ***
