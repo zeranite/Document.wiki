@@ -31,14 +31,14 @@ Click the Add new button to The next step.
 
 ![](http://www.mx7.com/i/aec/xYZZP3.png)
 
-<pre><code class="markdown">
+<pre><code class="markdown">Please contact support team to activate new Pantip account
 </code></pre>
 
-#### E-mail
+#### Email
 
 ![](http://www.mx7.com/i/d6f/jbP8Pt.png)
 
-<pre><code class="markdown">
+<pre><code class="markdown">Please contact support team to activate new Email account
 </code></pre>
 
 ***
