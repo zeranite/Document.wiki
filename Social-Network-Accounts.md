@@ -4,11 +4,17 @@ Click the Add new button to The next step.
 
 ![](http://www.mx7.com/i/cc7/fqovSD.png)
 
+Login your facebook account on this page.
+
 ![](http://www.mx7.com/i/596/nCdo3V.png)
 
 #### Facebook
 
+Click the Facebook icon to the next step.
+
 ![](http://www.mx7.com/i/5a5/DPAEg2.png)
+
+
 
 ![](http://www.mx7.com/i/be5/UbNOgW.png)
 
