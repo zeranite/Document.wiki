@@ -46,6 +46,8 @@ Click [Here](https://github.com/zeranite/Document/wiki/User-Menu#change-password
 
 ![](http://www.mx7.com/i/d06/EGtmFT.png)
 
+![](http://www.mx7.com/i/ca5/Zl3HH2.png)
+
 ***
 
 ### User Permision
