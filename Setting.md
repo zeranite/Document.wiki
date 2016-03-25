@@ -50,12 +50,16 @@ If you sure of your option then Click the OK button.
 <pre><code class="markdown">User : Select users to be included in the report
 </code></pre>
 
+***
+
 #### Date Range
 
 ![](http://www.mx7.com/i/e17/WQjtaI.png)
 
 <pre><code class="markdown">Custom Range: You can choose date range on this menu.
 </code></pre>
+
+***
 
 #### Export
 
@@ -65,6 +69,8 @@ If you sure of your option then Click the OK button.
 Excel (.xls): Choose this option if you want to export to xls file.
 </code></pre>
 
-#### If you sure of your option then Click the OK button.
+***
+
+If you sure of your option then Click the OK button.
 
 ![](http://www.mx7.com/i/bab/MnMQaD.png)
