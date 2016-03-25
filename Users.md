@@ -26,14 +26,16 @@ Click the Create button to create a new user.
 
 #### Edit
 
-Click the Edit button to edit user profile.
+Click the Edit icon to edit user profile.
+
 ![](http://www.mx7.com/i/e77/yYzLnT.png)
 
 Click [Here](https://github.com/zeranite/Document/wiki/User-Menu#my-profile) to read more.
 
 #### Change Password
 
-Click the Edit button to edit user profile.
+Click the Edit icon to edit user profile.
+
 ![](http://www.mx7.com/i/e77/yYzLnT.png)
 
 Click [Here](https://github.com/zeranite/Document/wiki/User-Menu#change-password) to read more.
