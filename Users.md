@@ -1,7 +1,5 @@
 ### All Users
 
-คำอธิบาย
-
 ![](http://www.mx7.com/i/b22/sOZknj.png)
 
 #### Add new
