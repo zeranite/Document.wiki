@@ -1,18 +1,22 @@
 ### Report
 
-##### Date Range
+#### Date Range
 
 ![](http://www.mx7.com/i/aeb/nl3H8j.png)
 
 <pre><code class="markdown">Custom Range: You can choose date range on this menu.
 </code></pre>
 
-##### Source
+***
+
+#### Source
 
 ![](http://www.mx7.com/i/5fc/laxCmu.png)
 
 <pre><code class="markdown">Source: You can choose the data source to show on this report.
 </code></pre>
+
+***
 
 #### Type of Report
 
@@ -20,6 +24,8 @@
 
 <pre><code class="markdown">
 </code></pre>
+
+***
 
 #### Export
 
