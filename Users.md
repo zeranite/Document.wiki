@@ -21,6 +21,7 @@ Profile Picture:
 </code></pre>
 
 Click the Create button to create a new user.
+
 ![](http://www.mx7.com/i/1d7/cNawKo.png)
 
 ***
